@@ -10,6 +10,8 @@
 | `auth_test.go` | `LoginRequest`, `RegisterRequest`, `LogoutRequest`, `RefreshTokenRequest` |
 | `authors_test.go` | `CreateAuthorRequest`, `UpdateAuthorRequest` |
 | `books_test.go` | `CreateBookRequest`, `UpdateBookRequest` |
+| `profile_test.go` | `UpdateProfileRequest`, `UpdatePasswordRequest` |
+| `users_test.go` | `UpdateUserRequest` |
 
 ## テストパターン
 

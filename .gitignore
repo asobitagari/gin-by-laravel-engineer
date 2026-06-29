@@ -1,0 +1,12 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+/bin/
+.claude/
+.vscode/
+
+# Go
+*.test
+coverage.out
+__debug_bin*
